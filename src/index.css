@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00bfff;
+  --color-background-light: #f5f8f8;
+  --color-background-dark: #0A2540;
+  --color-navy-deep: #071a2d;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Arial", sans-serif;
+
+  --radius-default: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@utility neon-glow {
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+body {
+  @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-body overflow-x-hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-primary/10 rounded-2xl shadow-xl;
+}
+
+.btn-platinum {
+  @apply bg-primary text-background-dark px-10 py-4 rounded-full font-black text-lg neon-glow flex items-center gap-2 hover:scale-105 transition-all duration-300;
+}

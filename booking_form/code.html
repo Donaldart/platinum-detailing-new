@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Platinum Mobile Detailing - Book Your Elite Service</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00bfff",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0a2540",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+        }
+        .neon-border {
+            border: 1px solid rgba(0, 191, 255, 0.4);
+        }
+        .bg-gradient-dark {
+            background: radial-gradient(circle at top right, rgba(0, 191, 255, 0.05), transparent),
+                        linear-gradient(to bottom, #0a2540, #061626);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col bg-gradient-dark overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-20 py-4 backdrop-blur-md sticky top-0 z-50 bg-background-dark/80">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-100 text-xl font-bold leading-tight tracking-tight">Platinum Mobile Detailing</h2>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<nav class="hidden md:flex gap-6 mr-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors text-primary border-b border-primary" href="#">Bookings</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex size-10 items-center justify-center rounded-full bg-slate-800/50 text-white hover:bg-primary/20 transition-all border border-slate-700/50">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/50" data-alt="User profile avatar circle" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArO_ELRXgtfz8DDgz_MOpOfglz5IQQasOa3IiNsB_5WfeGeRGYUFKvKYlvKCfZuRxb5Xiw4viaTulZpEHECSrmgiGTkpkHQsxjnVSkrxx9iIqAcWSxKiDHv4GNIZh_lc5Ad1MH40eRqiL6N8ONaXg2t057K9mkORf5QKOYlx3rXe50Xwh0w_6wr1mE-NHsC8A7JkEBe8O73yJbtekvLDefIHBzSnTU_Nd_-l1z_hwGN_D3Cnsw9sw-zw69mxetBQNU8L4G9am9ow");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
+<!-- Breadcrumbs & Title -->
+<div class="mb-10">
+<div class="flex items-center gap-2 text-primary/60 text-sm mb-4">
+<span>Services</span> <span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Vehicle</span> <span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-bold">Booking Form</span>
+</div>
+<h1 class="text-4xl md:text-5xl font-black tracking-tighter text-slate-100">Reserve Elite Detailing</h1>
+<p class="text-slate-400 mt-2 text-lg">Experience Albuquerque's most advanced ceramic and detailing studio.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Form Steps Container -->
+<div class="lg:col-span-2 space-y-8">
+<!-- Step 1: Service Selection -->
+<section class="bg-slate-900/40 rounded-xl p-6 border border-slate-800/50 neon-glow">
+<div class="flex items-center gap-3 mb-6">
+<span class="flex size-8 items-center justify-center rounded-full bg-primary text-slate-900 font-bold">1</span>
+<h2 class="text-xl font-bold">Select Your Package</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="relative flex flex-col p-4 rounded-lg bg-slate-800/30 border-2 border-primary cursor-pointer transition-all">
+<input checked="" class="hidden" name="service" type="radio"/>
+<div class="flex justify-between items-start mb-2">
+<span class="text-lg font-bold">Ceramic Coating</span>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+<p class="text-sm text-slate-400">9H Nano-technology protection with mirror-like gloss.</p>
+<span class="mt-4 font-bold text-primary">From $699</span>
+</label>
+<label class="relative flex flex-col p-4 rounded-lg bg-slate-800/30 border-2 border-transparent hover:border-primary/40 cursor-pointer transition-all">
+<input class="hidden" name="service" type="radio"/>
+<div class="flex justify-between items-start mb-2">
+<span class="text-lg font-bold">Full Detail</span>
+<span class="material-symbols-outlined text-slate-600">circle</span>
+</div>
+<p class="text-sm text-slate-400">Deep interior &amp; exterior restoration. Showroom finish.</p>
+<span class="mt-4 font-bold text-primary">From $299</span>
+</label>
+<label class="relative flex flex-col p-4 rounded-lg bg-slate-800/30 border-2 border-transparent hover:border-primary/40 cursor-pointer transition-all">
+<input class="hidden" name="service" type="radio"/>
+<div class="flex justify-between items-start mb-2">
+<span class="text-lg font-bold">Paint Correction</span>
+<span class="material-symbols-outlined text-slate-600">circle</span>
+</div>
+<p class="text-sm text-slate-400">Remove swirls and imperfections with multi-stage buffing.</p>
+<span class="mt-4 font-bold text-primary">From $450</span>
+</label>
+<label class="relative flex flex-col p-4 rounded-lg bg-slate-800/30 border-2 border-transparent hover:border-primary/40 cursor-pointer transition-all">
+<input class="hidden" name="service" type="radio"/>
+<div class="flex justify-between items-start mb-2">
+<span class="text-lg font-bold">Interior Elite</span>
+<span class="material-symbols-outlined text-slate-600">circle</span>
+</div>
+<p class="text-sm text-slate-400">Steam cleaned, leather conditioned, and ozone treated.</p>
+<span class="mt-4 font-bold text-primary">From $199</span>
+</label>
+</div>
+</section>
+<!-- Step 2: Vehicle Info -->
+<section class="bg-slate-900/40 rounded-xl p-6 border border-slate-800/50">
+<div class="flex items-center gap-3 mb-6">
+<span class="flex size-8 items-center justify-center rounded-full bg-slate-800 text-slate-100 font-bold border border-primary/30">2</span>
+<h2 class="text-xl font-bold">Vehicle Information</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-400">Make</label>
+<input class="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="e.g. Tesla" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-400">Model</label>
+<input class="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="e.g. Model S" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-slate-400">Year</label>
+<select class="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+<option>2024</option>
+<option>2023</option>
+<option>2022</option>
+<option>2021</option>
+<option>Earlier</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Step 3: Contact Info -->
+<section class="bg-slate-900/40 rounded-xl p-6 border border-slate-800/50">
+<div class="flex items-center gap-3 mb-6">
+<span class="flex size-8 items-center justify-center rounded-full bg-slate-800 text-slate-100 font-bold border border-primary/30">3</span>
+<h2 class="text-xl font-bold">Contact &amp; Location</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Full Name" type="text"/>
+<input class="bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Email Address" type="email"/>
+<input class="bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Phone Number" type="tel"/>
+<input class="bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Service Address in Albuquerque" type="text"/>
+</div>
+</section>
+<!-- Step 4: Appointment -->
+<section class="bg-slate-900/40 rounded-xl p-6 border border-slate-800/50">
+<div class="flex items-center gap-3 mb-6">
+<span class="flex size-8 items-center justify-center rounded-full bg-slate-800 text-slate-100 font-bold border border-primary/30">4</span>
+<h2 class="text-xl font-bold">Appointment Selection</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-slate-400 mb-2">Preferred Date</label>
+<input class="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none [color-scheme:dark]" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-400 mb-2">Preferred Time Slot</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="p-2 text-sm rounded-lg border border-slate-700 bg-slate-800/50 hover:border-primary transition-colors">08:00 AM</button>
+<button class="p-2 text-sm rounded-lg border border-primary bg-primary/20 text-primary transition-colors">11:00 AM</button>
+<button class="p-2 text-sm rounded-lg border border-slate-700 bg-slate-800/50 hover:border-primary transition-colors">02:00 PM</button>
+<button class="p-2 text-sm rounded-lg border border-slate-700 bg-slate-800/50 hover:border-primary transition-colors">05:00 PM</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Sidebar Summary -->
+<div class="lg:col-span-1">
+<div class="sticky top-28 space-y-6">
+<div class="bg-slate-900/60 rounded-xl border border-primary/30 p-6 backdrop-blur-sm shadow-2xl">
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+                                    Summary
+                                </h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm">
+<span class="text-slate-400">Package:</span>
+<span class="font-medium">Ceramic Coating 9H</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-400">Duration:</span>
+<span class="font-medium">6 - 8 Hours</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-400">Location:</span>
+<span class="font-medium">Mobile Service</span>
+</div>
+<div class="h-px bg-slate-800"></div>
+<div class="flex justify-between items-center pt-2">
+<span class="text-lg font-bold">Total Estimate</span>
+<span class="text-2xl font-black text-primary">$699.00</span>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/80 text-slate-900 font-black py-4 rounded-xl transition-all shadow-lg shadow-primary/20 uppercase tracking-wider mb-4">
+                                    Confirm Booking
+                                </button>
+<p class="text-[10px] text-center text-slate-500 uppercase tracking-widest">Secure 256-bit encrypted checkout</p>
+</div>
+<div class="bg-primary/5 rounded-xl border border-primary/20 p-6">
+<div class="flex items-center gap-4 mb-4">
+<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<div>
+<h4 class="font-bold">Platinum Guarantee</h4>
+<p class="text-xs text-slate-400">Lifetime support for coatings</p>
+</div>
+</div>
+<div class="flex -space-x-2 overflow-hidden mb-3">
+<img alt="" class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900" data-alt="Customer avatar reviewer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgtGtR7wUYp_ETZ8HHre-6cqlI_tBGu_cIWmOQhrXY4LSehJ4wygEYTF6G6xQv22vFGiUEzU54U3SgmgOHBy0ig7glko112kipxVrgWizDEG97Y1tYr6KoIj6671ULWi9c521tDLRvrH8ALmU3Axzi-ewcqqFAz6suX6e7g55pstk6HYACUnDUDhtKBkikjlzWf4nc_5_1pFs079COlHEmjQlfbjHJHfk1dInD8zfG10OVpnobNwf42JT8Q2t5ryXNRb9-hhnxlA"/>
+<img alt="" class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900" data-alt="Customer avatar reviewer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgtuXmy98drMXcpv-KWt5Ev2kJWvAHGalfNkNgBLYwenL3Mhye3SET64g4X5DzcBVDZbAacBXgyiy4tJg8kHNTyWv0PI8AHOHiEg1ZlNyWno_PFhCiWHC2vuXa2q_xCEwNAja4VWEWSTSDHmoSUXaGzltjbSNBhH9H79iaWvQhMU981Arm5PUIZgt56ARkgpdgGfiHJ6-79LeM2f-X-l3FT9Y_ovXV2f_1GITLkvXHba1Iivucoc9ZjBIPw2sF0DuWK-v_-sBeOw"/>
+<img alt="" class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900" data-alt="Customer avatar reviewer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNJ9JH3HerohWhncw-FEi41L8FwvFBjm8hxUKBMtCGLYGr9jbjaGZOys1o00IT0OlaU20u-E-VZ1zhj0MwPHkGs33zPD6yPnT8Bl8np-egdPjdWf5sidOtVi6LNfjFjVVpPQjhq_B-aHHUU8nEcU7ytFS3M1bMr3fEPqgjNmmH1lxkr15tKUbGdH4a65pWVxA1al4WHOiqGuj-BEPlpNPODec4MOhhMbgDpZxqzj72Kxv-BOHLa21zsltvu4_YpuOG2qDH_fGmXQ"/>
+<div class="h-8 w-8 rounded-full bg-slate-800 ring-2 ring-slate-900 flex items-center justify-center text-[10px] font-bold">+500</div>
+</div>
+<p class="text-xs text-slate-400 italic">"The ceramic coating on my Tesla is absolutely flawless. Albuquerque's best!" - Michael R.</p>
+</div>
+<!-- Map Section -->
+<div class="rounded-xl overflow-hidden border border-slate-800 h-48 relative">
+<img class="w-full h-full object-cover grayscale opacity-40" data-alt="Minimalist dark map of Albuquerque" data-location="Albuquerque" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkytsAHRQTA9XolXxKQd5UN-Km4NZXK8ob180XM9YIBDuR2A4oR8HbBOjhKMT5sCgkqYkF1ubtt6pExA9tv6ONvUS-SNAt61ofu2lTKLi_i7FSPmV3S1WIr2w5XqlQqkga0bDYv1XHcAiVghkdBqdAjyps1HgPCXVHlZf0MTmwl-4VJFwxYquO6rdwi7LVVyWDvTGcFbhlGBKeit3bZfTnNv6J6CBnDmuog3bbdni3pIqsRqKaDqP60KZ4KAQWtlh-AC4MLggjtg"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center bg-background-dark/40 backdrop-blur-[1px]">
+<span class="material-symbols-outlined text-primary text-4xl mb-1">location_on</span>
+<p class="text-xs font-bold uppercase tracking-widest text-white">Serving Albuquerque</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-slate-800/50 mt-20 py-10 px-6 md:px-20 bg-background-dark/50">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<div class="size-6 text-primary/60">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-sm font-medium text-slate-500">© 2024 Platinum Mobile Detailing</span>
+</div>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

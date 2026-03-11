@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00bfff",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0A2540",
+                        "navy-deep": "#071a2d",
+                        "navy-accent": "#143a5e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-navy-accent bg-background-dark/80 backdrop-blur-md px-6 py-4 lg:px-20">
+<div class="mx-auto flex max-w-7xl items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-background-dark">
+<span class="material-symbols-outlined font-bold">diamond</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-white">Platinum<span class="text-primary">Detailing</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-primary" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Gallery</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center rounded-full bg-primary px-6 py-2 text-sm font-bold text-background-dark hover:brightness-110 transition-all">
+                    Book Now
+                </button>
+<div class="h-10 w-10 rounded-full bg-navy-accent border border-primary/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+</div>
+</div>
+</header>
+<main class="mx-auto max-w-7xl px-6 py-12 lg:px-20">
+<!-- Hero Section -->
+<section class="mb-20 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
+<div class="flex-1 space-y-6">
+<span class="inline-block rounded-full bg-primary/10 px-4 py-1 text-xs font-bold uppercase tracking-widest text-primary border border-primary/20">
+                    Premium Car Care
+                </span>
+<h1 class="text-5xl font-bold leading-[1.1] text-white lg:text-7xl">
+                    Elite Detailing <br/><span class="text-primary">At Your Doorstep</span>
+</h1>
+<p class="max-w-2xl text-lg text-slate-400">
+                    Experience the ultimate in automotive rejuvenation. From ceramic coatings to deep interior restoration, we bring showroom quality to your driveway.
+                </p>
+<div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
+<button class="rounded-full bg-primary px-8 py-4 text-sm font-bold text-background-dark hover:shadow-[0_0_20px_rgba(0,191,255,0.4)] transition-all">
+                        View All Packages
+                    </button>
+<button class="rounded-full border border-navy-accent bg-transparent px-8 py-4 text-sm font-bold text-white hover:bg-navy-accent transition-all">
+                        Contact Specialist
+                    </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md lg:max-w-none">
+<div class="aspect-video w-full rounded-xl bg-navy-deep border border-navy-accent overflow-hidden shadow-2xl relative group" data-alt="High-end luxury sports car reflection after detailing">
+<div class="absolute inset-0 bg-gradient-to-tr from-background-dark/60 to-transparent"></div>
+<img alt="Luxury Car" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTVhw3n1n4VIBs7ENpFmOZVqwOmHz8NgqKXUMJq9FrVqmCo4XBQ-DIX2ygQXnLNBTESFjcUxMmdC48d7YR3LNY7G_cnG9xKMaJOj3MLYpmqqPINpnmaaYZKlfHqm1DKzRwsHuszZ-2Bd0vnpGHLqKQvKb1qAdAPtNUYuA5NV6CuBgDfxHBPlyus1sDQ_2C0oKLI5bFYnQDCtYBRu3l4DS9poYjhgf5dfXPUkfVpslNc39NyZGbR224AW94PxBcqw90AEiV9_ed-Q"/>
+</div>
+</div>
+</section>
+<!-- Main Services Grid -->
+<section class="mb-24">
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="text-3xl font-bold text-white">Our Core Services</h2>
+<p class="mt-2 text-slate-400">Tailored maintenance for every vehicle type.</p>
+</div>
+<div class="flex gap-2">
+<span class="h-1 w-12 rounded-full bg-primary"></span>
+<span class="h-1 w-4 rounded-full bg-navy-accent"></span>
+<span class="h-1 w-4 rounded-full bg-navy-accent"></span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Interior Detail -->
+<div class="group flex flex-col rounded-xl border border-navy-accent bg-navy-deep p-8 transition-all hover:border-primary/50 hover:shadow-[0_10px_30px_-15px_rgba(0,191,255,0.2)]">
+<div class="mb-6 flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-4xl">airline_seat_recline_extra</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Stage 1</span>
+</div>
+<h3 class="text-xl font-bold text-white">Interior Detail</h3>
+<p class="mt-4 text-sm leading-relaxed text-slate-400">Deep steam cleaning and conditioning for all surfaces. Removes stains, odors, and allergens.</p>
+<div class="my-8">
+<span class="text-4xl font-bold text-white">$150+</span>
+<span class="text-xs font-medium text-slate-500 block mt-1 uppercase">Starting Price</span>
+</div>
+<ul class="mb-8 space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Deep Vacuum &amp; Steam</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Leather Conditioning</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> UV Dashboard Protection</li>
+</ul>
+<button class="mt-auto w-full rounded-full bg-navy-accent py-3 text-sm font-bold text-white hover:bg-primary hover:text-background-dark transition-all">
+                        Book This Service
+                    </button>
+</div>
+<!-- Full Detail -->
+<div class="group relative flex flex-col rounded-xl border-2 border-primary bg-navy-deep p-8 shadow-[0_0_20px_rgba(0,191,255,0.1)]">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-[10px] font-black uppercase tracking-widest text-background-dark">
+                        Most Popular
+                    </div>
+<div class="mb-6 flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-4xl">minor_crash</span>
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Stage 2</span>
+</div>
+<h3 class="text-xl font-bold text-white">Full Detail</h3>
+<p class="mt-4 text-sm leading-relaxed text-slate-400">The complete makeover. Combines intensive interior care with high-gloss exterior protection.</p>
+<div class="my-8">
+<span class="text-4xl font-bold text-white">$299+</span>
+<span class="text-xs font-medium text-slate-500 block mt-1 uppercase">Starting Price</span>
+</div>
+<ul class="mb-8 space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Foam Wash &amp; Carnauba Wax</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Clay Bar Treatment</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Wheel &amp; Tire Rejuvenation</li>
+</ul>
+<button class="mt-auto w-full rounded-full bg-primary py-3 text-sm font-bold text-background-dark hover:brightness-110 transition-all">
+                        Book This Service
+                    </button>
+</div>
+<!-- Paint Correction -->
+<div class="group flex flex-col rounded-xl border border-navy-accent bg-navy-deep p-8 transition-all hover:border-primary/50 hover:shadow-[0_10px_30px_-15px_rgba(0,191,255,0.2)]">
+<div class="mb-6 flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-4xl">auto_fix_high</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Stage 3</span>
+</div>
+<h3 class="text-xl font-bold text-white">Paint Correction</h3>
+<p class="mt-4 text-sm leading-relaxed text-slate-400">Removing swirls, scratches, and oxidation to restore original clarity and depth to your paint.</p>
+<div class="my-8">
+<span class="text-4xl font-bold text-white">$450+</span>
+<span class="text-xs font-medium text-slate-500 block mt-1 uppercase">Starting Price</span>
+</div>
+<ul class="mb-8 space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Swirl &amp; Scratch Removal</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Multi-Stage Buffing</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Mirror Finish Polish</li>
+</ul>
+<button class="mt-auto w-full rounded-full bg-navy-accent py-3 text-sm font-bold text-white hover:bg-primary hover:text-background-dark transition-all">
+                        Book This Service
+                    </button>
+</div>
+<!-- Ceramic Coating -->
+<div class="group flex flex-col rounded-xl border border-navy-accent bg-navy-deep p-8 transition-all hover:border-primary/50 hover:shadow-[0_10px_30px_-15px_rgba(0,191,255,0.2)]">
+<div class="mb-6 flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-4xl">layers</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Stage 4</span>
+</div>
+<h3 class="text-xl font-bold text-white">Ceramic Coating</h3>
+<p class="mt-4 text-sm leading-relaxed text-slate-400">The ultimate shield. Permanent liquid polymer that bonds to paint for years of hydrophobic protection.</p>
+<div class="my-8">
+<span class="text-4xl font-bold text-white">$699+</span>
+<span class="text-xs font-medium text-slate-500 block mt-1 uppercase">Starting Price</span>
+</div>
+<ul class="mb-8 space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> 3-5 Year Warranty</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Hydrophobic Finish</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Chemical Resistance</li>
+</ul>
+<button class="mt-auto w-full rounded-full bg-navy-accent py-3 text-sm font-bold text-white hover:bg-primary hover:text-background-dark transition-all">
+                        Book This Service
+                    </button>
+</div>
+</div>
+</section>
+<!-- Feature Spotlight: Ceramic Coating -->
+<section class="mb-24 rounded-xl bg-navy-accent/20 border border-navy-accent p-1 hidden lg:block">
+<div class="flex flex-col lg:flex-row overflow-hidden rounded-xl">
+<div class="w-full lg:w-1/2 min-h-[400px] relative" data-alt="Close up of water beading on ceramic coated car paint">
+<img alt="Ceramic Coating" class="absolute inset-0 h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz_7Pvt_2nfT2nnCvoyFqPQlpyd7DAsTp0B7rzS66LvW6BHQboygUDEqzXcX9s1bd8NxqBxLDLWWAvD8Td7biGytLcBsqfZiaZZ2mVjWF9krx1KjdmisSHsEPUTJ0gtlvNwtnn3EaL6qhtvR521Y5bjit5h9x2GnfloskEUhS41DLdZ-0pWQvzduCUAdZ5dvfOAMuY-5Kusdymbg9dzs9c04q5sSSLyvR77sQfQ286gjIaaGo2rVzSK4b-eMv6v5dUMKHw6R5-EQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/80 via-transparent to-transparent"></div>
+</div>
+<div class="w-full lg:w-1/2 p-12 flex flex-col justify-center bg-navy-deep">
+<h3 class="text-3xl font-bold text-white mb-6">Why Choose Ceramic Coating?</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Permanent Protection</h4>
+<p class="text-sm text-slate-400">Unlike wax that wears off in weeks, ceramic coating provides years of durable defense against the elements.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Extreme Hydrophobics</h4>
+<p class="text-sm text-slate-400">Water and dirt simply slide off, making your maintenance washes 10x faster and easier.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">flare</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Unrivaled Depth</h4>
+<p class="text-sm text-slate-400">Achieve a mirror-like shine that enhances the color and clarity of your factory paint.</p>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<button class="rounded-full bg-primary px-8 py-3 text-sm font-bold text-background-dark hover:shadow-[0_0_15px_rgba(0,191,255,0.3)] transition-all">
+                            Inquire About Ceramic Packages
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mb-24 rounded-xl bg-gradient-to-br from-primary to-navy-accent p-12 text-center lg:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 h-64 w-64 rounded-full bg-white/10 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 h-64 w-64 rounded-full bg-background-dark/30 blur-3xl"></div>
+<div class="relative z-10 flex flex-col items-center gap-8">
+<h2 class="text-4xl font-bold tracking-tight text-background-dark md:text-5xl lg:max-w-3xl">
+                    Ready to give your vehicle the platinum treatment?
+                </h2>
+<p class="max-w-xl text-lg font-medium text-background-dark/80">
+                    Schedule your appointment today. We come to your home or office with everything needed to transform your ride.
+                </p>
+<button class="rounded-full bg-background-dark px-10 py-4 text-lg font-bold text-white hover:scale-105 transition-transform shadow-xl">
+                    Book Your Transformation
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-navy-accent bg-navy-deep px-6 py-12 lg:px-20">
+<div class="mx-auto flex max-w-7xl flex-col gap-12 lg:flex-row lg:justify-between">
+<div class="max-w-sm space-y-6">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-background-dark">
+<span class="material-symbols-outlined font-bold">diamond</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-white">Platinum Detailing</h2>
+</div>
+<p class="text-sm leading-relaxed text-slate-400">
+                    Premium mobile detailing services specializing in high-end automotive restoration and protection. Serving the greater metropolitan area with passion.
+                </p>
+<div class="flex gap-4">
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-navy-accent text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-navy-accent text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-navy-accent text-primary hover:bg-primary hover:text-background-dark transition-all" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12 sm:grid-cols-3">
+<div class="space-y-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-white">Services</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Interior Detail</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Ceramic Coating</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Paint Correction</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Full Packages</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-white">Company</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Our Process</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Reviews</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-xs font-bold uppercase tracking-widest text-white">Legal</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mx-auto mt-16 max-w-7xl border-t border-navy-accent pt-8 text-center text-xs text-slate-500">
+<p>© 2024 Platinum Mobile Detailing. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

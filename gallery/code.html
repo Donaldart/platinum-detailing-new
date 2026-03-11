@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00bfff",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0A2540",
+                        "navy-deep": "#051626",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(0, 191, 255, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">flare</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight">PLATINUM<span class="text-primary italic font-black">DETAILING</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">Home</a>
+<a class="text-primary text-sm font-medium uppercase tracking-widest" href="#">Gallery</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">Services</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#">Packages</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-primary/80 text-navy-deep px-6 py-2.5 rounded-full font-bold text-sm transition-all neon-glow uppercase tracking-tighter">
+                        Book Service
+                    </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative py-20 px-6 md:px-20 overflow-hidden bg-navy-deep">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-0 left-1/4 w-96 h-96 bg-primary rounded-full blur-[120px]"></div>
+</div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Visual Excellence</span>
+<h1 class="text-5xl md:text-7xl font-black text-white leading-tight mb-6">THE ART OF <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-white">PERFECTION</span></h1>
+<p class="text-slate-400 text-lg md:text-xl leading-relaxed max-w-xl">
+                                Dive into our portfolio of ceramic coatings, paint corrections, and luxury interior restorations. Each project is a testament to our obsession with detail.
+                            </p>
+</div>
+<div class="flex gap-4">
+<div class="glass-effect p-6 rounded-2xl flex flex-col items-center">
+<span class="text-3xl font-bold text-white">500+</span>
+<span class="text-slate-500 text-xs uppercase tracking-widest">Vehicles Protected</span>
+</div>
+<div class="glass-effect p-6 rounded-2xl flex flex-col items-center border-primary/30">
+<span class="text-3xl font-bold text-primary">5.0</span>
+<span class="text-slate-500 text-xs uppercase tracking-widest">Rating</span>
+</div>
+</div>
+</div>
+<!-- Category Tabs -->
+<div class="flex overflow-x-auto gap-4 pb-4 no-scrollbar border-b border-white/5">
+<button class="flex items-center gap-2 px-6 py-3 bg-primary text-navy-deep rounded-full font-bold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">grid_view</span> All Transformations
+                        </button>
+<button class="flex items-center gap-2 px-6 py-3 glass-effect text-white hover:border-primary/50 transition-all rounded-full font-bold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">auto_fix_high</span> Paint Correction
+                        </button>
+<button class="flex items-center gap-2 px-6 py-3 glass-effect text-white hover:border-primary/50 transition-all rounded-full font-bold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">shield</span> Ceramic Coating
+                        </button>
+<button class="flex items-center gap-2 px-6 py-3 glass-effect text-white hover:border-primary/50 transition-all rounded-full font-bold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">airline_seat_recline_extra</span> Interior Detail
+                        </button>
+<button class="flex items-center gap-2 px-6 py-3 glass-effect text-white hover:border-primary/50 transition-all rounded-full font-bold text-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">water_drop</span> Water Beading
+                        </button>
+</div>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="py-12 px-6 md:px-20 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1: Water Beading -->
+<div class="group relative overflow-hidden rounded-xl bg-navy-deep border border-white/5 transition-all hover:border-primary/50">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of extreme water beading on blue sports car hood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3ngMyLZNGn00DbIY3XOQUmzBgy1i2Kv_x5PDYUzccld8ob91-vW4ELUSoXLP3uhIYAanUUSPzvMA5Cxkno20XKO8Ax9lF2F1UW00l9oNC01JrymkkK-2Fugcvq3jQ9o101pFveJuBzbkjsl88GOFZlov4i7vyVMl6y_tHKc6lIpzWpLeiEr8NkPJtWzp4ibkeQ2kCfXJrd19pV3e_OkpLS7hOFWfJ3c5JKD2mSgxh86rxG2AzbmAhZceuDunwa23noqcl2izm6Q"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary/20 text-primary text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold mb-3 inline-block">Water Beading</span>
+<h3 class="text-white text-xl font-bold">Hydrophobic Shield</h3>
+<p class="text-slate-400 text-sm mt-1">Ceramic Pro Titanium Level</p>
+</div>
+<button class="size-12 rounded-full glass-effect flex items-center justify-center text-white hover:bg-primary hover:text-navy-deep transition-all">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Mirror Shine -->
+<div class="group relative overflow-hidden rounded-xl bg-navy-deep border border-white/5 transition-all hover:border-primary/50">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Reflective mirror finish on a black luxury car door" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDJyMB5nK5SpXcatZFM2qOOP-rdiSZbNtgK_jhpc0axkbWHXet0SUV4AgIlnD1StrqPjAKfo1i0sZ9CUprj6Hc7rOpSrpDMe88zaBB-z3PPrDccJKETi4Ba7PoE67_pMIX7ZMyL9RPdPvfEd2HWlz_VbdMvFWLFS7VCflBRMkepRayQI_g6-Rfay-QA-N_Whvzt7ap5u9G0ykD4abBWYWOHBhcUJy-55Of2OLBP7E_OOKZ6_lGUv6vVYggnJWUIPFmxLdiDpv5Ww"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary/20 text-primary text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold mb-3 inline-block">Mirror Shine</span>
+<h3 class="text-white text-xl font-bold">Infinite Depth</h3>
+<p class="text-slate-400 text-sm mt-1">3-Stage Paint Correction</p>
+</div>
+<button class="size-12 rounded-full glass-effect flex items-center justify-center text-white hover:bg-primary hover:text-navy-deep transition-all">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Interior -->
+<div class="group relative overflow-hidden rounded-xl bg-navy-deep border border-white/5 transition-all hover:border-primary/50">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Clean luxury car interior with white leather seats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSPipUyxJekarmXoJxKMVJbqiYUEPaIkbmKHvvRDC6Q38qkaet6DQoJHP97kPgf99ZAKiK_I-gwyZs-F3-iBZiY_sMfQjCopNenDZnf1AU-7gWxQDOwkJREcUYPLTIE-uMziEmzzDecMj3-RKb426TNF0SKPb_37e-q9wJrzgdtTSb1iF6QyvMQx5XqqNpda36kAAW9NphmrRLhnXlUW2JmdQ1jzG5J59vRZfFeBO5wlybbbrsPeFa7XU3d2XAVlB3jBvSnBdfhQ"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary/20 text-primary text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold mb-3 inline-block">Interior Detail</span>
+<h3 class="text-white text-xl font-bold">Cockpit Revival</h3>
+<p class="text-slate-400 text-sm mt-1">Deep Leather Nourishment</p>
+</div>
+<button class="size-12 rounded-full glass-effect flex items-center justify-center text-white hover:bg-primary hover:text-navy-deep transition-all">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4: Wheel Gloss -->
+<div class="group relative overflow-hidden rounded-xl bg-navy-deep border border-white/5 lg:col-span-2 transition-all hover:border-primary/50">
+<div class="aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a polished chrome wheel on a dark car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfNKkXVm8UoeXxFZsbhGGvvkLEoDSThB-4z6OvBRQ8CCrLlG_vP1CdvBww1oeLjo08G1DByB1fup2moaiJBsRhUbgX3DRP5JJtJWgwlzu1LqQ6qTy6lDWD21CLt265EcC5PAGur4WNWCLnwJkEorUlL9zfJPf04RBEze4NBoAadMXNiq1srzov_NtVoPuxwS5zjvqI12O9m_A1wMRCU-aLq5UnhTpwrqyC9XniSah128UMYVKi4GMELhEJOvU3s17pVPYZwQQjBA"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary/20 text-primary text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold mb-3 inline-block">Detail Focus</span>
+<h3 class="text-2xl font-bold text-white uppercase tracking-tight">Precision Wheel Restoration</h3>
+<p class="text-slate-400 text-base mt-2">Eliminating iron deposits and restoring factory gloss to custom forged wheels.</p>
+</div>
+<button class="bg-primary text-navy-deep px-6 py-3 rounded-full font-bold text-xs uppercase tracking-widest transition-all hover:scale-105 active:scale-95">
+                                        View Case Study
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Card 5: Gloss Enhancement -->
+<div class="group relative overflow-hidden rounded-xl bg-navy-deep border border-white/5 transition-all hover:border-primary/50">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Deep gloss finish on a bright red sports car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChmXfxynHmHAu1L7bmu_lhN-mxhqNvm_Q07uEvnQ8zFBtXlwcuAcrL_1pPbAufEXCv8OA1lYVTKZtpEpK0fJAxhfB69SyVepQHctTG9PVnPRG17makaiT5Z4jvl5NK22SaWBBJOFc7AtwyN0aT7F1pzGjSlNKpgYAQFPzmt1awIZmPIVBfdii-0B0KSBR2nqTuuVv7byoFIO2Q900sVm4CD9an1YGMsk8CkbZNyQnEGecdl2fix3yrpoKT9UO9bWi2GO8J8kqOhg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary/20 text-primary text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold mb-3 inline-block">Gloss Boost</span>
+<h3 class="text-white text-xl font-bold">Wet Look Finish</h3>
+<p class="text-slate-400 text-sm mt-1">Show-Car Wax Application</p>
+</div>
+<button class="size-12 rounded-full glass-effect flex items-center justify-center text-white hover:bg-primary hover:text-navy-deep transition-all">
+<span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="mt-20 glass-effect rounded-xl p-8 md:p-12 text-center relative overflow-hidden border-primary/20">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-primary/10 rounded-full blur-[80px]"></div>
+<h2 class="text-3xl md:text-4xl font-black text-white mb-6 uppercase tracking-tight">Ready for your transformation?</h2>
+<p class="text-slate-400 max-w-2xl mx-auto mb-10 text-lg">
+                            Experience the Platinum standard. Our booking schedule fills up fast—reserve your precision detailing session today.
+                        </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-4">
+<button class="w-full md:w-auto bg-primary text-navy-deep px-10 py-4 rounded-full font-black text-sm uppercase tracking-widest neon-glow hover:scale-105 transition-transform">
+                                Book Your Detail Now
+                            </button>
+<button class="w-full md:w-auto border border-white/20 hover:bg-white/5 text-white px-10 py-4 rounded-full font-bold text-sm uppercase tracking-widest transition-colors">
+                                View Pricing Packages
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-navy-deep pt-16 pb-8 px-6 md:px-20 border-t border-white/5">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">flare</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight uppercase">Platinum Detailing</h2>
+</div>
+<p class="text-slate-500 max-w-md leading-relaxed mb-6">
+                            The gold standard in mobile automotive restoration. We bring high-end precision detailing directly to your location, using only the finest products and techniques in the industry.
+                        </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full glass-effect flex items-center justify-center text-white hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="size-10 rounded-full glass-effect flex items-center justify-center text-white hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="size-10 rounded-full glass-effect flex items-center justify-center text-white hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">video_library</span></a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Services</h4>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Ceramic Coating</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Paint Correction</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Interior Restoration</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Full Detail Packages</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase tracking-widest text-sm">Location</h4>
+<p class="text-slate-500 text-sm mb-4">Servicing Los Angeles &amp; Orange County</p>
+<div class="flex items-center gap-2 text-primary font-bold text-sm">
+<span class="material-symbols-outlined text-sm">call</span>
+                            (555) 123-4567
+                        </div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-600 text-xs tracking-widest uppercase">© 2024 Platinum Mobile Detailing. All Rights Reserved.</p>
+<div class="flex gap-8 text-slate-600 text-xs tracking-widest uppercase font-medium">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
